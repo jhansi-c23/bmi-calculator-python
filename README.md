@@ -1,23 +1,65 @@
-# BMI Calculator
+# BMI Calculator using Python
 
-# Ask user for weight in kilograms
-weight = float(input("Enter your weight in kgs: "))
+A simple BMI (Body Mass Index) Calculator built using Python. This project calculates BMI based on user weight and height and displays the health category.
 
-# Ask user for height in meters
-height = float(input("Enter your height in meters: "))
+## Features
+- Calculates BMI
+- Displays BMI category
+- Simple user input system
+- Beginner-friendly Python project
 
-# Calculate BMI
-bmi = weight / (height ** 2)
+## Technologies Used
+- Python
 
-# Check BMI category
-if bmi < 18.5:
-    category = "Underweight"
-elif 18.5 <= bmi < 25:
-    category = "Normal weight"
-elif 25 <= bmi < 30:
-    category = "Overweight"
-else:
-    category = "Obese"
+## Concepts Used
+- Variables
+- User Input
+- Conditional Statements
+- Mathematical Operations
 
-# Display result
-print(f"Your BMI is: {bmi:.2f}. You are in the {category} category.")
+## How to Run
+
+1. Install Python
+2. Save the file as `bmi_calculator.py`
+3. Run the program using:
+
+```bash
+python bmi_calculator.py
+```
+
+## Sample Output
+
+```text
+Enter your weight in kgs: 55
+Enter your height in meters: 1.6
+
+Your BMI is: 21.48. You are in the Normal weight category.
+```
+
+## BMI Categories
+- Underweight
+- Normal weight
+- Overweight
+- Obese
+
+## Project Structure
+
+```text
+bmi-calculator-python/
+│
+├── bmi_calculator.py
+├── README.md
+```
+
+## Learning Outcome
+This project helped me improve my understanding of:
+- Python basics
+- Conditional statements
+- Formula implementation
+- Real-world problem solving
+
+## Future Improvements
+- Add GUI using Tkinter
+- Add multiple user support
+- Store BMI history
+- Improve input validation
